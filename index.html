@@ -4,13 +4,82 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FoxoOS</title>
+  <meta name="description" content="Dystrybucja Linuksa na bazie CachyOS w dwóch wersjach: Retro na LXQt i Modern na GNOME.">
+  <meta property="og:title" content="FoxoOS">
+  <meta property="og:description" content="Linux na bazie CachyOS z dwoma pulpitami: Retro i Modern.">
+  <link rel="icon" href="img/logo.webp" type="image/webp">
   <link rel="stylesheet" href="style.css">
-  <script src="terminal.js" defer></script>
-  <script src="main.js" defer></script>
 </head>
 <body>
-  <header></header>
-  <main></main>
-  <footer></footer>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="top">
+    <span class="name">FoxoOS</span>
+    <nav aria-label="Główna">
+      <a href="#system">System</a>
+      <a href="#ekipa">Ekipa</a>
+      <a href="https://github.com/Foxo-Technologies">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="tresc">
+    <section class="hero">
+      <h1>Jeden Linux,<br>dwa pulpity</h1>
+      <p class="lead">FoxoOS stoi na CachyOS. Wybierasz Retro albo Modern, a pod spodem masz ten sam system.</p>
+
+      <fieldset class="switch">
+        <legend>Wersja</legend>
+        <label><input type="radio" name="wersja" id="retro" checked><span>Retro</span></label>
+        <label><input type="radio" name="wersja" id="modern"><span>Modern</span></label>
+      </fieldset>
+
+      <div class="stage">
+        <img class="fox" src="img/logo.webp" width="300" height="300" alt="">
+        <figure class="window only-retro">
+          <div class="bar" aria-hidden="true"><span>FoxoOS Retro</span><i></i><i></i><i></i></div>
+          <img src="img/retro.webp" width="1280" height="800" alt="Pulpit FoxoOS Retro: pomarańczowa tapeta z lisem i pasek zadań z przyciskiem Start">
+        </figure>
+        <figure class="window only-modern">
+          <div class="bar" aria-hidden="true"><span>FoxoOS Modern</span><i></i><i></i><i></i></div>
+          <img src="img/modern.webp" width="1280" height="800" alt="Pulpit FoxoOS Modern: ciemny GNOME z dokiem na dole ekranu">
+        </figure>
+      </div>
+
+      <p class="about only-retro">LXQt z motywem FoxoUI. Pasek zadań, menu Start i szklane ramki okien w pomarańczu.</p>
+      <p class="about only-modern">GNOME 51 z motywem FoxoUI Modern. Ciemne szkło, dok na dole i pomarańczowy akcent.</p>
+    </section>
+
+    <section id="system">
+      <h2>Co jest w środku</h2>
+      <table>
+        <thead><tr><td></td><th scope="col">Retro</th><th scope="col">Modern</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Pulpit</th><td>LXQt</td><td>GNOME 51</td></tr>
+          <tr><th scope="row">Okna</th><td>xfwm4 i picom, X11</td><td>GNOME Shell, Wayland</td></tr>
+          <tr><th scope="row">Wygląd</th><td><a href="https://github.com/jezszymon/FoxoUI">FoxoUI</a></td><td><a href="https://github.com/jezszymon/FoxoUI-Modern">FoxoUI Modern</a></td></tr>
+          <tr><th scope="row">Baza</th><td colspan="2">CachyOS (Arch) z jądrem linux-cachyos</td></tr>
+          <tr><th scope="row">Init</th><td colspan="2">systemd</td></tr>
+          <tr><th scope="row">Pakiety</th><td colspan="2">pacman, repozytoria CachyOS i Archa</td></tr>
+          <tr><th scope="row">Start</th><td colspan="2">UEFI i BIOS, 64 bity</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="stan">
+      <h2>Na jakim to etapie</h2>
+      <p>Obie wersje budują się jako obrazy live i startują w maszynie wirtualnej. Nie ma jeszcze instalatora ani publicznego ISO do pobrania. Gdy będzie co testować na sprzęcie, link pojawi się tutaj.</p>
+    </section>
+
+    <section id="ekipa">
+      <h2>Ekipa</h2>
+      <ul class="team">
+        <li><a href="https://github.com/bun1a-dev">bun1a-dev</a><span>koordynacja, kernel</span></li>
+        <li><a href="https://github.com/jezszymon">jezszymon (TakiHeczer)</a><span>koordynacja, FoxoUI, Retro i Modern</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://github.com/Foxo-Technologies">Foxo Technologies na GitHubie</a>
+  </footer>
 </body>
 </html>
