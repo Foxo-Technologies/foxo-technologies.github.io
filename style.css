@@ -80,13 +80,9 @@ footer {
 .top {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 0.5rem 2rem;
   padding: 1.25rem 0;
-}
-
-.name {
-  font-weight: 700;
 }
 
 nav {

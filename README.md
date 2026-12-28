@@ -1,11 +1,7 @@
 # Strona FoxoOS
 
-Czysty HTML i CSS, bez budowania. GitHub Pages wystawia gałąź `main` pod https://foxo-technologies.github.io/.
+https://foxo-technologies.github.io/
 
-Podgląd lokalnie:
+Zwykły HTML i CSS. Push na `main` i po chwili jest na stronie.
 
-```bash
-python3 -m http.server
-```
-
-Zrzuty w `img/` są z obrazów live odpalonych w QEMU.
+Zrzuty w `img/` są z QEMU. Jak zmieni się wygląd, trzeba zrobić nowe.
