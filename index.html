@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FoxoOS</title>
-  <meta name="description" content="Linux na bazie CachyOS z pulpitem LXQt.">
+  <meta name="description" content="Dystrybucja Linuksa z własnym kernelem, środowiskiem FoxoUI i graficznym instalatorem.">
   <meta property="og:title" content="FoxoOS">
-  <meta property="og:description" content="Linux na bazie CachyOS z pulpitem LXQt.">
+  <meta property="og:description" content="Dystrybucja Linuksa z własnym kernelem, środowiskiem FoxoUI i graficznym instalatorem.">
   <link rel="icon" href="img/logo.webp" type="image/webp">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -15,7 +15,7 @@
   <header class="top">
     <nav aria-label="Główna">
       <a href="#system">System</a>
-      <a href="#ekipa">Ekipa</a>
+      <a href="#zespol">Zespół</a>
       <a href="https://github.com/Foxo-Technologies">GitHub</a>
     </nav>
   </header>
@@ -23,7 +23,7 @@
   <main id="tresc">
     <section class="hero">
       <h1>FoxoOS</h1>
-      <p class="lead">Linux na bazie CachyOS. Na razie jest wersja Retro na LXQt.</p>
+      <p class="lead">Dystrybucja Linuksa z własnym kernelem, środowiskiem FoxoUI i graficznym instalatorem.</p>
 
       <div class="stage">
         <img class="fox" src="img/logo.webp" width="300" height="300" alt="">
@@ -33,35 +33,34 @@
         </figure>
       </div>
 
-      <p class="about">LXQt przerobiony na stare Windowsy, tylko pomarańczowy.</p>
+      <p class="about">FoxoUI Retro to lekki pulpit w klasycznym stylu, z menu Start i paskiem zadań.</p>
     </section>
 
     <section id="system">
-      <h2>Co w środku</h2>
+      <h2>System</h2>
       <table>
         <tbody>
-          <tr><th scope="row">Pulpit</th><td>LXQt</td></tr>
-          <tr><th scope="row">Okna</th><td>xfwm4 i picom, X11</td></tr>
-          <tr><th scope="row">Wygląd</th><td><a href="https://github.com/jezszymon/FoxoUI">FoxoUI</a></td></tr>
-          <tr><th scope="row">Baza</th><td>CachyOS, czyli Arch</td></tr>
-          <tr><th scope="row">Kernel</th><td>linux-cachyos</td></tr>
-          <tr><th scope="row">Init</th><td>systemd</td></tr>
-          <tr><th scope="row">Pakiety</th><td>pacman</td></tr>
-          <tr><th scope="row">Start</th><td>UEFI i BIOS, 64 bity</td></tr>
+          <tr><th scope="row">Pulpit</th><td>FoxoUI Retro na LXQt i Xfwm4</td></tr>
+          <tr><th scope="row">Kernel</th><td>FoxoKernel, zoptymalizowany pod responsywność pulpitu i gry</td></tr>
+          <tr><th scope="row">Instalator</th><td>graficzny, działa bez połączenia z internetem</td></tr>
+          <tr><th scope="row">Dysk</th><td>Btrfs, opcjonalne szyfrowanie LUKS2</td></tr>
+          <tr><th scope="row">Aktualizacje</th><td>ciągłe (rolling release)</td></tr>
+          <tr><th scope="row">Pakiety</th><td>pacman, repozytoria CachyOS i Arch Linuksa</td></tr>
+          <tr><th scope="row">Platforma</th><td>x86_64, UEFI i BIOS</td></tr>
         </tbody>
       </table>
     </section>
 
     <section id="stan">
-      <h2>Kiedy będzie</h2>
-      <p>Nie wiadomo. Na razie działa w maszynie wirtualnej i nie ma instalatora. Jak będzie ISO, wrzucimy tu link.</p>
+      <h2>Status projektu</h2>
+      <p>FoxoOS jest w fazie rozwoju i przechodzi testy w maszynach wirtualnych. Obraz ISO pojawi się na tej stronie po testach na fizycznym sprzęcie.</p>
     </section>
 
-    <section id="ekipa">
-      <h2>Ekipa</h2>
+    <section id="zespol">
+      <h2>Zespół</h2>
       <ul class="team">
         <li><a href="https://github.com/bun1a-dev">bun1a-dev</a><span>koordynacja, kernel</span></li>
-        <li><a href="https://github.com/jezszymon">jezszymon (TakiHecker)</a><span>koordynacja, FoxoUI, Retro</span></li>
+        <li><a href="https://github.com/jezszymon">jezszymon (TakiHecker)</a><span>koordynacja, FoxoUI</span></li>
       </ul>
     </section>
   </main>
