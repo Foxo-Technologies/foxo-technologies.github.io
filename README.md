@@ -1,11 +1,11 @@
-# Strona FoxoOS
+# Strona internetowa FoxoOS
 
-https://foxo-technologies.github.io/
+Kod źródłowy strony https://foxo-technologies.github.io/.
 
-Zwykły HTML i CSS. Push na `main` i po chwili jest na stronie.
+Strona jest napisana w czystym HTML i CSS i nie wymaga budowania. Podgląd lokalny zapewnia otwarcie pliku `index.html` w przeglądarce. Zmiany w gałęzi `main` są publikowane automatycznie przez GitHub Pages.
 
-Zrzuty w `img/` są z QEMU. Jak zmieni się wygląd, trzeba zrobić nowe.
+Zrzuty ekranu znajdują się w katalogu `img/` i powinny odpowiadać aktualnej wersji systemu.
 
 ## Licencja
 
-Kod GPL-3.0. Logo i screeny należą do projektu FoxoOS.
+Kod jest udostępniony na licencji GPL-3.0. Logo i zrzuty ekranu należą do projektu FoxoOS.

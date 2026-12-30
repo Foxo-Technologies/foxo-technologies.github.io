@@ -18,26 +18,6 @@
   color-scheme: light;
 }
 
-/* skórka strony idzie za wybraną wersją */
-:root:has(#modern:checked) {
-  --bg: #121214;
-  --panel: #1f1714;
-  --text: #f4ece6;
-  --muted: #b9a598;
-  --line: #43302a;
-  --accent: #ff9c59;
-  --bar: #2b1c15;
-  --bar-text: #e8d5c8;
-  --font: "Adwaita Sans", Inter, Cantarell, system-ui, sans-serif;
-  --radius: 22px;
-  color-scheme: dark;
-}
-
-:root:has(#retro:checked) .only-modern,
-:root:has(#modern:checked) .only-retro {
-  display: none;
-}
-
 html {
   scroll-behavior: smooth;
 }
@@ -54,8 +34,7 @@ a {
   text-underline-offset: 0.2em;
 }
 
-:focus-visible,
-.switch input:focus-visible + span {
+:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
@@ -113,42 +92,9 @@ h2 {
   font-size: 1.2rem;
 }
 
-.switch {
-  display: inline-flex;
-  margin: 0;
-  padding: 4px;
-  border: 1px solid var(--line);
-  border-radius: calc(var(--radius) + 4px);
-  background: var(--panel);
-}
-
-.switch legend,
-.switch input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-}
-
-.switch span {
-  display: block;
-  min-width: 7.5rem;
-  padding: 0.6rem 1.25rem;
-  border-radius: var(--radius);
-  text-align: center;
-  cursor: pointer;
-}
-
-.switch input:checked + span {
-  background: var(--accent);
-  color: var(--bg);
-  font-weight: 700;
-}
-
 .stage {
   position: relative;
-  margin-top: 2.5rem;
+  margin-top: 6.5rem;
 }
 
 /* lis siedzi za górną krawędzią okna */
@@ -183,12 +129,9 @@ h2 {
   padding: 0.4rem 0.75rem;
   background: var(--bar);
   color: var(--bar-text);
+  text-shadow: 0 1px 2px #7a2c00;
   font-size: 0.875rem;
   font-weight: 700;
-}
-
-.only-retro .bar {
-  text-shadow: 0 1px 2px #7a2c00;
 }
 
 .bar span {
@@ -201,10 +144,6 @@ h2 {
   border: 1px solid currentcolor;
   border-radius: 3px;
   opacity: 0.8;
-}
-
-.only-modern .bar i {
-  border-radius: 50%;
 }
 
 .about {
@@ -268,11 +207,6 @@ footer {
     right: 0;
     bottom: calc(100% - 1.5rem);
     width: 7rem;
-  }
-
-  .switch span {
-    min-width: 5.5rem;
-    padding-inline: 0.75rem;
   }
 
   tbody th {
