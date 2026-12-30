@@ -1,0 +1,30 @@
+# Kasuje przeterminowane klucze do ISO testowych
+name: Klucze
+
+on:
+  schedule:
+    - cron: "11 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          mkdir k
+          gh release view klucze --json assets --jq '.assets[].name' >names || exit 0
+          [[ -s names ]] || exit 0
+          gh release download klucze --dir k
+          now="$(date +%s)"
+          for f in k/*.key; do
+            read -r expires _ <"$f"
+            if ((now >= expires)); then
+              gh release delete-asset klucze "${f##*/}" --yes
+            fi
+          done
